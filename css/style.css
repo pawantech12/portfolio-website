@@ -8,7 +8,7 @@ body{
     border: none;
     background-color: #fff;
     font-size: 1.5rem;
-    color: #fca61f;
+    color: darkred;
 }
 /* styling navbar links  */
 .navbar-nav a{
@@ -16,7 +16,7 @@ body{
     position: relative;
 }
 .navbar-nav a:hover{
-    color: darkblue;
+    color: darkred;
 }
 .navbar-nav a:after {    
     background: none repeat scroll 0 0 transparent;
@@ -27,7 +27,7 @@ body{
     left: 50%;
     top: 35px;
     position: absolute;
-    background: #fca61f;
+    background: darkred;
     transition: width 0.3s ease 0s, left 0.3s ease 0s;
     width: 0;
   }
@@ -38,7 +38,7 @@ body{
   /* styling contact btn  */
 .c-btn{
     border: none;
-    background: #fca61f;
+    background: darkred;
     color: #fff;
     font-size: 1.2rem;
 }
@@ -70,7 +70,7 @@ body{
 .link{
     text-decoration: none;
     font-size: 1.2rem;
-    color: #fca61f;
+    color: darkred;
     position: relative;
 }
 .link::after{
@@ -128,7 +128,7 @@ body{
 }
 .expertise a{
     text-decoration: none;
-    color: #fca61f;
+    color: darkred;
 }
 .expertise a:hover{
     color: #6f34fe;
@@ -211,7 +211,7 @@ body{
   margin: 0 25px;
 }
 #myBtnContainer button:hover{
-    color: #fca61f;
+    color: darkred;
 }
 
 #myBtnContainer button:focus{
@@ -276,11 +276,11 @@ body{
     text-decoration: none;
 }
 .blogpost a:hover{
-    color: #fca61f;
+    color: darkred;
 }
 .blog .blogpost .read-more-btn{
     text-decoration: none;
-    color: #fca61f;
+    color: darkred;
     font-size: 1.1rem;
 }
 .blog .blogpost .read-more-btn:hover{
@@ -296,7 +296,7 @@ body{
     margin-top: -3%;
 }
 .btn-c i{
-    color: #fca61f;
+    color: darkred;
 }
 .modal-body .content span{
     font-size: 1rem;
@@ -311,7 +311,7 @@ body{
 }
 .contact-details i{
     font-size: 1.5rem;
-    color: #fca61f;
+    color: darkred;
 }
 .contact-details p{
     font-size: 1.2rem;
@@ -319,7 +319,7 @@ body{
 }
 .contact-form .form-control:focus{
     box-shadow: none;
-    border: 1px solid #fca61f;
+    border: 1px solid darkred;
 }
 .contact-form .form-control{
     padding: 10px 10px;
@@ -380,7 +380,7 @@ footer .link-group a:hover{
     right: 40px;
     display: none;
     font-size: 1.4rem;
-    background-color: #fca61f;
+    background-color: darkred;
     color: #fff;
     animation: pulse 3s infinite;
 }
